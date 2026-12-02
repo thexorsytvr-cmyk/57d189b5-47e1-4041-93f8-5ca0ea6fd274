@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #0f0f0f;
+  color: #e0e0e0;
+  font-family: system-ui, -apple-system, sans-serif;
+  padding: 1.25rem 1.5rem;
+}
+
+.error {
+  max-width: 480px;
+}
+
+.code {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ff6b6b;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+.message {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #b0b0b0;
+}
