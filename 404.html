@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>chimp_not_found</title>
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+img {
+  max-width: 40%;
+  max-height: 40%;
+  width: auto;
+  height: auto;
+  image-rendering: pixelated;
+}
+</style>
+</head>
+<body>
+<img src="assets/gif/cc.gif" alt="">
+<audio src="assets/sound/lqm.mp3" autoplay loop></audio>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const audio = document.querySelector('audio');
+  audio.volume = 1;
+  function forcePlay() {
+    audio.play().catch(() => {});
+  }
+  forcePlay();
+  audio.addEventListener('pause', forcePlay);
+  setInterval(forcePlay, 500);
+  document.addEventListener('click', forcePlay);
+  document.addEventListener('keydown', forcePlay);
+  document.addEventListener('touchstart', forcePlay);
+});
+</script>
+</body>
+</html>
